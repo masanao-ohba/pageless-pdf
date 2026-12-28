@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<meta charset="utf-8">
+<title>Pageless PDF</title>
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#c9ced8, #4a5160); --sub: light-dark(#555e6e, #aab2c0); --accent: light-dark(#1f5fbf, #7fb0ff); }
+  body { width: 280px; margin: 0; padding: 14px; font: 13px/1.5 system-ui, sans-serif; }
+  fieldset { border: 0; margin: 0 0 10px; padding: 0; display: grid; gap: 6px; }
+  .mode { display: grid; grid-template-columns: auto 1fr; gap: 0 8px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .mode:has(:checked) { border-color: var(--accent); }
+  .mode small { grid-column: 2; color: var(--sub); }
+  .check { display: flex; gap: 8px; padding: 3px 0; cursor: pointer; }
+  button { width: 100%; margin-top: 10px; padding: 9px; border: 0; border-radius: 8px; background: #1f5fbf; color: #fff; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #target { margin: 0 0 10px; color: var(--sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #status { margin: 10px 0 0; white-space: pre-line; overflow-wrap: anywhere; }
+  #status:empty { display: none; }
+  #status.error { color: light-dark(#b3261e, #ff9a92); }
+</style>
+<p id="target"></p>
+<form id="form">
+  <fieldset>
+    <label class="mode"><input type="radio" name="mode" value="screen" checked><b data-i18n="modeScreen"></b><small data-i18n="modeScreenHint"></small></label>
+    <label class="mode"><input type="radio" name="mode" value="small"><b data-i18n="modeSmall"></b><small data-i18n="modeSmallHint"></small></label>
+  </fieldset>
+  <label class="check"><input type="checkbox" name="contentOnly" checked><span data-i18n="contentOnly"></span></label>
+  <label class="check"><input type="checkbox" name="saveAs"><span data-i18n="saveAs"></span></label>
+  <button id="save" data-i18n="save" disabled></button>
+</form>
+<p id="status" role="status"></p>
+<script type="module" src="popup.js"></script>
+</html>

@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"other","version":"1","content_scripts":[{"matches":["http://*/*","https://*/*"],"js":["c.js"]}],"web_accessible_resources":[{"resources":["f.html"],"matches":["<all_urls>"]}]}

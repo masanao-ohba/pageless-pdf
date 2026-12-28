@@ -1,0 +1,83 @@
+{
+  "description": {
+    "message": "Save the page you are viewing as a single continuous PDF, in its on-screen colors and with no page breaks."
+  },
+  "actionTitle": {
+    "message": "Save as a pageless PDF"
+  },
+  "modeScreen": {
+    "message": "Match the screen"
+  },
+  "modeScreenHint": {
+    "message": "Keeps the page's own fonts"
+  },
+  "modeSmall": {
+    "message": "Smaller file"
+  },
+  "modeSmallHint": {
+    "message": "Lighter fonts for Japanese and code"
+  },
+  "contentOnly": {
+    "message": "Leave out menus and input boxes"
+  },
+  "saveAs": {
+    "message": "Always ask where to save"
+  },
+  "save": {
+    "message": "Save PDF"
+  },
+  "target": {
+    "message": "Page: $1"
+  },
+  "noTarget": {
+    "message": "No page to save is open."
+  },
+  "busy": {
+    "message": "Another page is being saved. Try again when it finishes."
+  },
+  "stepLoad": {
+    "message": "Loading the whole page…"
+  },
+  "stepJoin": {
+    "message": "Joining it into one page…"
+  },
+  "stepPrint": {
+    "message": "Creating the PDF…"
+  },
+  "stepSave": {
+    "message": "Saving…"
+  },
+  "saved": {
+    "message": "Saved ($1)."
+  },
+  "maybePartial": {
+    "message": "This is a long page, so the end may be missing."
+  },
+  "declined": {
+    "message": "Save canceled."
+  },
+  "cancelled": {
+    "message": "Stopped because Cancel was pressed on the warning bar."
+  },
+  "failed": {
+    "message": "Could not save the page."
+  },
+  "failedOtherExtension": {
+    "message": "Could not save the page because of something another extension shows on it."
+  },
+  "failedDebugger": {
+    "message": "Developer tools or a similar tool is connected to this page. Close it and try again."
+  },
+  "failedRestricted": {
+    "message": "Browser settings pages and the extension store cannot be saved."
+  },
+  "details": {
+    "message": "Details: $1"
+  },
+  "tooLong": {
+    "message": "The page is too long to fit on one PDF page."
+  },
+  "notOnePage": {
+    "message": "The page could not be fitted on one PDF page."
+  }
+}
